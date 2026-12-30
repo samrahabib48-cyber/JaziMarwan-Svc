@@ -9,5 +9,4 @@
 
 ## البناء
 افتح المشروع في Android Studio أو:
-    gradle wrapper
     ./gradlew assembleDebug
